@@ -15,6 +15,7 @@ The app says when there is a new version, and asks before it downloads it. The a
 
 ## Credits
 
+- **Avionics and Engine Package:** Flammable Studios
 - **Aircraft setup (TFLPTEIMOTFQOTS):** Kyle DeGonge, with StableSystem and Todaloo
 - **CF6-50 and RB211 engines:** The Engine Magicians
 - **Window plugs:** future_pilot_sweden
